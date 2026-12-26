@@ -22,3 +22,5 @@ mathematics. Not peer reviewed.
 Publication consent: yes.
 
 Signed: David Balsa <davidbp87@gmail.com>
+
+Repository: https://github.com/davidbp87-droid/erdos-894-fibonacci-distance-chromatic
