@@ -1,0 +1,7 @@
+k=2: T=2 witness OK, second search agrees
+k=3: T=3 witness OK, second search agrees
+k=4: T=8 witness OK, second search agrees
+k=5: T=12 witness OK, second search agrees
+6-colouring of G_614 OK
+negative controls rejected as required
+VERIFY PASS

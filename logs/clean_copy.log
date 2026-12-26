@@ -1,0 +1,13 @@
+T(2)=2 nodes=5 t=0.00s witness=01
+T(3)=3 nodes=16 t=0.00s witness=012
+T(4)=8 nodes=161 t=0.00s witness=01230123
+T(5)=12 nodes=4046 t=0.01s witness=012341034201
+6-colouring of G_614 found, nodes=44449 t=0.12s
+wrote data/results.json
+k=2: T=2 witness OK, second search agrees
+k=3: T=3 witness OK, second search agrees
+k=4: T=8 witness OK, second search agrees
+k=5: T=12 witness OK, second search agrees
+6-colouring of G_614 OK
+negative controls rejected as required
+VERIFY PASS
