@@ -39,3 +39,16 @@ mathematics. Not peer reviewed.
 Publication consent: yes.
 
 Signed: David Balsa <davidbp87@gmail.com>
+
+## Reviewer note (2026-12-27)
+The reviewer (verdict VERIFIED, 2026-12-27) pointed out a 6-colouring of
+all of Z, m -> floor(6*{m*theta}) with theta=(5-sqrt(5))/10, which
+together with T(5)=12 above would give chromatic number exactly 6 for
+the Fibonacci distance graph. Caution: this extension is the
+reviewer's, not a claim of this package; we only checked the colouring
+numerically on a finite range (m in [-5000,5000), Fibonacci distances
+<5000, no monochromatic edge) and did not include a proof for all
+integers here. The reviewer also noted a 2025 paper by A. Srivastava
+(Fibonacci Quarterly 63(2), doi 10.1080/00150517.2025.2503249) computing
+the chromatic number of this graph, seen by them only in abstract, so
+the value 6 may already be in print; no priority is claimed.
